@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top Celulares de Alta Gama con Mejores Cámaras 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Orbitron:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* Reset y configuración global */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #0a0a2a, #030a1a);
+      color: #e0f7fa;
+      min-height: 100vh;
+      padding: 0 16px;
+    }
+
+    /* Cabecera principal */
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: 16px;
+      margin: 20px auto;
+      max-width: 1000px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+      border: 1px solid rgba(0, 255, 255, 0.3);
+    }
+
+    header h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(1.8rem, 5vw, 3.2rem);
+      color: #00ccff;
+      text-shadow: 0 0 10px rgba(0, 204, 255, 0.6);
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #b2ebf2;
+    }
+
+    /* Contenedor principal */
+    .container {
+      max-width: 1024px;
+      margin: 0 auto;
+      padding: 20px 0;
+    }
+
+    /* Formulario con efecto glassmorphism */
+    .form-container {
+      background: rgba(30, 30, 50, 0.7);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 24px;
+      margin: 20px 0;
+      border: 1px solid rgba(0, 255, 255, 0.2);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    }
+
+    .form-container h2 {
+      margin-bottom: 16px;
+      font-size: 1.4rem;
+      color: #00ccff;
+      font-family: 'Orbitron', sans-serif;
+      text-shadow: 0 0 5px rgba(0, 204, 255, 0.4);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 4px;
+      font-weight: 500;
+      color: #b2ebf2;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(0, 255, 255, 0.3);
+      background: rgba(10, 10, 30, 0.8);
+      color: #e0f7fa;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+      border-color: #00ccff;
+    }
+
+    /* Botones con efecto neón */
+    .btn {
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 500;
+      transition: 0.3s;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    .btn-primary {
+      background: linear-gradient(45deg, #0066ff, #00ccff);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(45deg, #0055dd, #0099cc);
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.6);
+    }
+
+    .btn-warning {
+      background: linear-gradient(45deg, #cc6600, #ff9900);
+      color: white;
+    }
+
+    .btn-warning:hover {
+      background: linear-gradient(45deg, #b35900, #e68a00);
+      box-shadow: 0 0 15px rgba(255, 150, 0, 0.6);
+    }
+
+    .btn-danger {
+      background: linear-gradient(45deg, #cc0000, #ff3333);
+      color: white;
+    }
+
+    .btn-danger:hover {
+      background: linear-gradient(45deg, #b30000, #cc0000);
+      box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+    }
+
+    .btn-container {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    /* Tarjetas del top (glassmorphism + neón) */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: rgba(20, 20, 40, 0.7);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px solid rgba(0, 255, 255, 0.2);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6),
+                  0 0 15px rgba(0, 255, 255, 0.4);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .card-header img {
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid rgba(0, 255, 255, 0.3);
+    }
+
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #00ccff;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    .card-subtitle {
+      font-size: 0.9rem;
+      color: #b2ebf2;
+      margin-bottom: 8px;
+    }
+
+    .score {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 14px;
+      background: rgba(0, 255, 255, 0.2);
+      border: 1px solid rgba(0, 255, 255, 0.4);
+      color: #00ccff;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .card-body p {
+      margin-top: 8px;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      margin-top: 16px;
+      display: flex;
+      gap: 10px;
+    }
+
+    /* Footer de contacto */
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 40px;
+      border-top: 1px solid rgba(0, 255, 255, 0.2);
+      font-size: 0.9rem;
+      color: #b2ebf2;
+    }
+
+    footer a {
+      color: #00ccff;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+      text-shadow: 0 0 8px rgba(0, 204, 255, 0.6);
+    }
+
+    /* Responsive (mobile‑first) */
+    @media (max-width: 768px) {
+      header {
+        padding: 30px 16px;
+      }
+
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      .form-container {
+        padding: 20px;
+      }
+
+      .card-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .card-header img {
+        margin-bottom: 8px;
+      }
+
+      .card-footer {
+        flex-direction: column;
+      }
+    }
+
+    /* Notificación tipo toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 12px 20px;
+      border-radius: 8px;
+      background: rgba(30, 30, 50, 0.9);
+      color: #e0f7fa;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+      z-index: 1000;
+      opacity: 0;
+      transition: opacity 0.3s;
+      border: 1px solid rgba(0, 255, 255, 0.3);
+    }
+
+    .toast.visible {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <!-- CABECERA -->
+  <header>
+    <h1>Top Celulares de Alta Gama con Mejores Cámaras 2026</h1>
+    <p>Explora, compara y personaliza el top de smartphones de alta gama con las mejores cámaras.</p>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="container">
+    <!-- Formulario para agregar/editar celular -->
+    <div class="form-container">
+      <h2 id="form-title">Agregar nuevo celular</h2>
+      <form id="device-form">
+        <!-- ID oculto (para saber si es edición o creación) -->
+        <input type="hidden" id="device-id" value="" />
+
+        <div class="form-group">
+          <label for="brand">Marca</label>
+          <input type="text" id="brand" placeholder="Ej. Apple, Samsung, Xiaomi" required />
+        </div>
+
+        <div class="form-group">
+          <label for="model">Modelo</label>
+          <input type="text" id="model" placeholder="Ej. iPhone 18 Pro Max, Galaxy S26 Ultra" required />
+        </div>
+
+        <div class="form-group">
+          <label for="score">Puntuación de cámara (1-10)</label>
+          <input
+            type="number"
+            id="score"
+            min="1"
+            max="10"
+            placeholder="1-10"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="megapixels">Megapíxeles principales</label>
+          <input
+            type="text"
+            id="megapixels"
+            placeholder="Ej. 48 MP, 200 MP"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="aperture">Apertura de la lente</label>
+          <input
+            type="text"
+            id="aperture"
+            placeholder="Ej. f/1.7, f/1.4"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="stabilization">Tipo de estabilización</label>
+          <input
+            type="text"
+            id="stabilization"
+            placeholder="Ej. OIS, OIS + EIS"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="features">Características principales de la cámara</label>
+          <textarea
+            id="features"
+            rows="3"
+            placeholder="Ej. Modo Noche 4.0, zoom óptico 10x, video 8K, IA avanzada..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="btn-container">
+          <button type="submit" class="btn btn-primary">Guardar celular</button>
+          <button type="button" id="cancel-edit" class="btn btn-warning">Cancelar</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Lista de tarjetas (top) -->
+    <div class="cards" id="devices-list">
+      <!-- Tarjetas generadas dinámicamente con JavaScript -->
+    </div>
+  </div>
+
+  <!-- Notificación toast -->
+  <div id="toast" class="toast">Acción completada</div>
+
+  <!-- PIE DE PÁGINA CON CONTACTO -->
+  <footer>
+    <p>
+      Plataforma creada por <strong>TúNombre</strong> • Teléfono: +52 123 456 7890 •
+      Email: <a href="mailto:contacto@topcameraphones.com">contacto@topcameraphones.com</a>
+    </p>
+    <p>Esta página te ayuda a comparar y mantener tu propio top de celulares de alta gama con las mejores cámaras.</p>
+  </footer>
+
+  <script>
+    /**
+     * ESTRUCTURA DE CADA CELULAR (objetos en el array `devices`)
+     * id: número único
+     * brand: marca (string)
+     * model: modelo (string)
+     * score: puntuación de cámara 1-10 (number)
+     * megapixels: megapíxeles principales (string)
+     * aperture: apertura de lente (string)
+     * stabilization: tipo de estabilización (string)
+     * features: características de la cámara (string)
+     * image: URL de imagen placeholder (string)
+     */
+    let devices = [
+      {
+        id: 1,
+        brand: "Apple",
+        model: "iPhone 18 Pro Max",
+        score: 9.8,
+        megapixels: "48 MP",
+        aperture: "f/1.5",
+        stabilization: "Sensor‑Shift OIS",
+        features: "Modo ProRAW mejorado, Dolby Vision 4K, IA de video cinemático, Modo Noche 4.0.",
+        image: "https://placehold.co/400x300/000000/00ccff?text=Apple+iPhone+18+Pro+Max",
+      },
+      {
+        id: 2,
+        brand: "Samsung",
+        model: "Galaxy S26 Ultra",
+        score: 9.7,
+        megapixels: "200 MP",
+        aperture: "f/1.7",
+        stabilization: "OIS + EIS avanzado",
+        features: "Sensor de 1/1.3\", zoom óptico 10x, modo Noche 4.0, IA avanzada de retrato y paisaje.",
+        image: "https://placehold.co/400x300/003366/00ccff?text=Samsung+Galaxy+S26+Ultra",
+      },
+      {
+        id: 3,
+        brand: "Xiaomi",
+        model: "Xiaomi 15 Ultra",
+        score: 9.3,
+        megapixels: "50 MP tri‑cámara",
+        aperture: "f/1.9 – f/4.1",
+        stabilization: "OIS + EIS",
+        features: "Triple lente: gran angular, teleobjetivo y macro, modo astrofotografía, IA de escena.",
+        image: "https://placehold.co/400x300/330066/00ccff?text=Xiaomi+15+Ultra",
+      },
+      {
+        id: 4,
+        brand: "Google",
+        model: "Pixel 9 Pro XL",
+        score: 9.2,
+        megapixels: "50 MP",
+        aperture: "f/1.8",
+        stabilization: "OIS + EIS",
+        features: "Algoritmo Night Sight 3.0, IA Detectar Escenas, HDR mejorado y procesamiento avanzado.",
+        image: "https://placehold.co/400x300/003300/00ccff?text=Google+Pixel+9+Pro+XL",
+      },
+      {
+        id: 5,
+        brand: "Huawei",
+        model: "Pura 80 Pro+",
+        score: 9.1,
+        megapixels: "50 MP periscopio",
+        aperture: "f/1.4",
+        stabilization: "OIS + AIS",
+        features: "Zoom óptico 5x, ultra gran angular, modo astrofotografía y IA de color profesional.",
+        image: "https://placehold.co/400x300/660033/00ccff?text=Huawei+Pura+80+Pro%2B",
+      },
+    ];
+
+    // Próximo ID disponible para nuevos celulares
+    let nextId = 6;
+
+    /* ELEMENTOS DEL DOM */
+    const form        = document.getElementById("device-form");
+    const formTitle   = document.getElementById("form-title");
+    const deviceIdInp = document.getElementById("device-id");
+    const brandInp    = document.getElementById("brand");
+    const modelInp    = document.getElementById("model");
+    const scoreInp    = document.getElementById("score");
+    const megaInp     = document.getElementById("megapixels");
+    const aperInp     = document.getElementById("aperture");
+    const stabInp     = document.getElementById("stabilization");
+    const featuresInp = document.getElementById("features");
+    const list        = document.getElementById("devices-list");
+    const cancelBtn   = document.getElementById("cancel-edit");
+    const toast       = document.getElementById("toast");
+
+    /**
+     * Ordena el array `devices` por puntuación de cámara (mayor a menor).
+     * Se llama después de agregar, editar o eliminar un celular.
+     */
+    function sortDevices() {
+      devices.sort((a, b) => b.score - a.score);
+    }
+
+    /**
+     * Renderiza todas las tarjetas en la lista (vacía y vuelve a crear).
+     * Se usa cada vez que se modifica el array (add, edit, delete).
+     */
+    function renderDevices() {
+      list.innerHTML = "";
+
+      devices.forEach((device) => {
+        const card = document.createElement("div");
+        card.className = "card";
+
+        card.innerHTML = `
+          <div class="card-header">
+            <img src="${device.image}" alt="${device.brand} ${device.model}" />
+            <div>
+              <div class="card-title">${device.brand} ${device.model}</div>
+              <div class="card-subtitle">
+                Cámara: ${device.megapixels}, ${device.aperture} • Estab.: ${device.stabilization}
+              </div>
+              <span class="score">Puntuación: ${device.score.toFixed(1)}</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <p><strong>Características:</strong> ${device.features}</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn btn-warning edit-btn" data-id="${device.id}">Editar</button>
+            <button class="btn btn-danger delete-btn" data-id="${device.id}">Eliminar</button>
+          </div>
+        `;
+
+        list.appendChild(card);
+      });
+    }
+
+    /**
+     * Carga los datos guardados en localStorage (si existen).
+     * Si el formato JSON está mal o no existe, mantiene el array inicial.
+     */
+    function loadFromLocalStorage() {
+      const saved = localStorage.getItem("top-camera-phones");
+      if (saved) {
+        try {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed.devices)) devices = parsed.devices;
+          if (typeof parsed.nextId === "number") nextId = parsed.nextId;
+        } catch (e) {
+          console.warn("Error al cargar localStorage, usando datos iniciales.");
+        }
+      }
+      sortDevices();
+    }
+
+    /**
+     * Guarda el estado actual de `devices` y `nextId` en localStorage.
+     * Permite que al recargar la página los cambios se mantengan.
+     */
+    function saveToLocalStorage() {
+      const data = {
+        devices,
+        nextId,
+      };
+      try {
+        localStorage.setItem("top-camera-phones", JSON.stringify(data));
+      } catch (e) {
+        console.error("No se pudo guardar en localStorage", e);
+      }
+    }
+
+    /**
+     * Muestra una notificación tipo toast con un mensaje.
+     * La notificación aparece y desaparece automáticamente.
+     * @param {string} message - Mensaje a mostrar.
+     */
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add("visible");
+      setTimeout(() => {
+        toast.classList.remove("visible");
+      }, 3000);
+    }
+
+    /**
+     * Maneja el envío del formulario (nuevo celular o edición).
+     * 1. Recoge los valores del formulario.
+     * 2. Valida que todos los campos estén llenos y que la puntuación sea 1–10.
+     * 3. Si no hay ID, crea un nuevo celular.
+     * 4. Si hay ID, actualiza el celular existente.
+     * 5. Ordena el array, vuelve a renderizar y guarda en localStorage.
+     */
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const id =
+        deviceIdInp.value !== "" ? parseInt(deviceIdInp.value) : null;
+      const brand     = brandInp.value.trim();
+      const model     = modelInp.value.trim();
+      const score     = parseFloat(scoreInp.value);
+      const megapix   = megaInp.value.trim();
+      const aper      = aperInp.value.trim();
+      const stab      = stabInp.value.trim();
+      const features  = featuresInp.value.trim();
+
+      // Validación básica
+      if (
+        !brand ||
+        !model ||
+        isNaN(score) ||
+        score < 1 ||
+        score > 10 ||
+        !megapix ||
+        !aper ||
+        !stab ||
+        !features
+      ) {
+        alert(
+          "Completa todos los campos correctamente.\nLa puntuación debe ser un número entre 1 y 10."
+        );
+        return;
+      }
+
+      if (id === null) {
+        // CASO 1: AGREGAR NUEVO CELULAR
+        const newDevice = {
+          id: nextId++,
+          brand,
+          model,
+          score,
+          megapixels: megapix,
+          aperture: aper,
+          stabilization: stab,
+          features,
+          image: encodeImageURL(brand, model),
+        };
+
+        devices.push(newDevice);
+        showToast(`Celular "${brand} ${model}" agregado al top.`);
+
+      } else {
+        // CASO 2: EDITAR CELULAR EXISTENTE
+        const index = devices.findIndex((d) => d.id === id);
+        if (index !== -1) {
+          devices[index] = {
+            ...devices[index],
+            brand,
+            model,
+            score,
+            megapixels: megapix,
+            aperture: aper,
+            stabilization: stab,
+            features,
+          };
+          showToast(`Celular "${brand} ${model}" editado.`);
+        }
+      }
+
+      sortDevices();
+      renderDevices();
+      saveToLocalStorage();
+      form.reset();
+      deviceIdInp.value = "";
+      formTitle.textContent = "Agregar nuevo celular";
+    });
+
+    /**
+     * Cancela la edición: limpia el formulario y vuelve al modo "agregar".
+     */
+    cancelBtn.addEventListener("click", function () {
+      form.reset();
+      deviceIdInp.value = "";
+      formTitle.textContent = "Agregar nuevo celular";
+    });
+
+    /**
+     * Carga y completa el formulario con los datos de un celular para editarlo.
+     * @param {number} id - ID del celular.
+     */
+    function editDevice(id) {
+      const device = devices.find((d) => d.id === id);
+      if (!device) return;
+
+      deviceIdInp.value = id;
+      brandInp.value     = device.brand;
+      modelInp.value     = device.model;
+      scoreInp.value     = device.score;
+      megaInp.value      = device.megapixels;
+      aperInp.value      = device.aperture;
+      stabInp.value      = device.stabilization;
+      featuresInp.value  = device.features;
+
+      formTitle.textContent = `Editar: ${device.brand} ${device.model}`;
+    }
+
+    /**
+     * Elimina un celular del listado.
+     * Pide confirmación al usuario; si acepta, lo borra del array.
+     */
+    function deleteDevice(id) {
+      const device = devices.find((d) => d.id === id);
+      if (!device) return;
+
+      const confirmMsg = `¿Eliminar "${device.brand} ${device.model}" del top?`;
+      if (confirm(confirmMsg)) {
+        const before = devices.length;
+        devices = devices.filter((d) => d.id !== id);
+        if (devices.length < before) {
+          sortDevices();
+          renderDevices();
+          saveToLocalStorage();
+          showToast(`Celular "${device.brand} ${device.model}" eliminado.`);
+        }
+      }
+    }
+
+    /**
+     * Escucha clics en los botones "Editar" y "Eliminar" dentro de las tarjetas.
+     * Extrae el ID del atributo `data-id` y llama a la función adecuada.
+     */
+    list.addEventListener("click", function (e) {
+      if (e.target.classList.contains("edit-btn")) {
+        const id = parseInt(e.target.dataset.id);
+        editDevice(id);
+      } else if (e.target.classList.contains("delete-btn")) {
+        const id = parseInt(e.target.dataset.id);
+        deleteDevice(id);
+      }
+    });
+
+    /**
+     * Genera una URL de imagen placeholder con texto personalizado usando placehold.co.
+     * Usa colores azul oscuro / neón por defecto.
+     * @param {string} brand - Marca del celular.
+     * @param {string} model - Modelo del celular.
+     * @returns {string} URL de placeholder.
+     */
+    function encodeImageURL(brand, model) {
+      const text = encodeURIComponent(`${brand} ${model}`);
+      return `https://placehold.co/400x300/003366/00ccff?text=${text}`;
+    }
+
+    /**
+     * INICIALIZACIÓN
+     * 1. Carga datos del localStorage si existen.
+     * 2. Ordena el array por puntuación.
+     * 3. Renderiza las tarjetas.
+     * 4. Guarda los datos (por si es la primera visita).
+     */
+    loadFromLocalStorage();
+    renderDevices();
+    saveToLocalStorage();
+  </script>
+</body>
+</html>
